@@ -1,0 +1,121 @@
+product_id,product_name,category,unit_price,unit_cost
+PROD-0001,By Furniture Item 1,Furniture,340.21,249.29
+PROD-0002,Identify Sprts Item 2,Sprts,660.13,402.37
+PROD-0003,Listen Groceries Item 3,GROCERIES,144.64,65.75
+PROD-0004,Forward Clothing Item 4,Clothing,56.98,40.07
+PROD-0005,Tonight Clothing Item 5, Clothing,543.0,351.77
+PROD-0006,However Electronics Item 6   ,Electronics,23.42,17.32
+PROD-0007,Level Furniture Item 7,Furniture,750.04,355.76
+PROD-0008,Machine Electronics Item 8,Electronics,167.73,77.86
+PROD-0009,Also Electronics Item 9,electronics,277.3,161.85
+PROD-0010,Alone Electronics Item 10,electronics,391.59,196.55
+PROD-0011,Cost Clothing Item 11,Clothing,552.61,248.02
+PROD-0012,Onto Clothing Item 12, Clothing,266.47,140.76
+PROD-0013,Receive Furniture Item 13,Furniture ,413.18,278.82
+PROD-0014,Traditional Groceries Item 14,Groceries,183.71,106.55
+PROD-0015,State Electronics Item 15,Electronics,535.21,222.79
+PROD-0016,Floor Groceries Item 16,Groceries,548.75,252.25
+PROD-0017,Usually Electronics Item 17,electronics,63.22,46.28
+PROD-0018,Seat Groceries Item 18,GROCERIES,869.24,593.64
+PROD-0019,Community Groceries Item 19,Groceries,277.63,120.54
+PROD-0020,Million Furniture Item 20   ,Furniture,617.39,342.07
+PROD-0021,Lawyer Sports Item 21,Sports,114.22,65.48
+PROD-0022,Center Electronics Item 22,Electronics,35.78,25.7
+PROD-0023,Forget Clothing Item 23,Clothing,236.61,149.51
+PROD-0024,Senior Furniture Item 24,Furniture,283.98,165.28
+PROD-0025,Improve Electronics Item 25,Electronics,494.31,229.71
+PROD-0026,Method Furniture Item 26,Furniture,872.78,585.89
+PROD-0027,South Electronics Item 27,electronics,845.85,603.25
+PROD-0028,Break Furniture Item 28,Furniture ,540.12,390.32
+PROD-0029,Outside Clothing Item 29, Clothing,84.2,39.46
+PROD-0030,Republican Clothing Item 30, Clothing,45.48,23.37
+PROD-0031,Military Clothing Item 31, Clothing,352.87,174.66
+PROD-0032,Receive Groceries Item 32,GROCERIES,746.72,391.93
+PROD-0033,Once Sports Item 33,Sports,256.44,151.29
+PROD-0034,Reveal Groceries Item 34   ,GROCERIES,131.13,89.27
+PROD-0035,Notice Electronics Item 35,electronics,71.72,53.46
+PROD-0036,Owner Groceries Item 36,GROCERIES,696.16,326.88
+PROD-0037,Many Groceries Item 37,GROCERIES,9.94,6.81
+PROD-0038,Maybe Electronics Item 38,electronics,637.64,417.75
+PROD-0039,Or Clothing Item 39,Clothing,695.29,296.13
+PROD-0040,Too Groceries Item 40,Groceries,325.83,143.55
+PROD-0041,Close Clothing Item 41, Clothing,777.48,480.6
+PROD-0042,Move Electronics Item 42   ,electronics,301.15,127.16
+PROD-0043,Arrive Groceries Item 43,Groceries,283.33,145.58
+PROD-0044,Include Clothing Item 44, Clothing,658.0,410.03
+PROD-0045,Everyone Furniture Item 45,Furniture ,799.06,451.69
+PROD-0046,Miss Sprts Item 46,Sprts,112.04,72.79
+PROD-0047,Perhaps Sports Item 47,Sports,685.9,409.1
+PROD-0048,Huge Furniture Item 48,Furniture,695.02,398.13
+PROD-0049,Practice Groceries Item 49,GROCERIES,472.85,259.9
+PROD-0050,Require Groceries Item 50,GROCERIES,27.75,12.15
+PROD-0051,Head Sprts Item 51,Sprts,33.13,20.63
+PROD-0052,Space Furniture Item 52,Furniture,286.35,165.51
+PROD-0053,Feel Electronics Item 53,electronics,817.27,398.22
+PROD-0054,Full Electronics Item 54,electronics,372.29,247.37
+PROD-0055,Ask Electronics Item 55,electronics,209.77,89.56
+PROD-0056,Ahead Electronics Item 56,electronics,264.33,120.65
+PROD-0057,Performance Groceries Item 57,GROCERIES,837.08,571.59
+PROD-0058,Answer Clothing Item 58, Clothing,,403.2
+PROD-0059,Career Sports Item 59,Sports,724.29,337.01
+PROD-0060,Third Sports Item 60,Sports,-803.84,473.28
+PROD-0061,Hit Electronics Item 61,electronics,-727.66,519.28
+PROD-0062,Happy Sports Item 62,Sports,289.61,127.0
+PROD-0063,Table Sprts Item 63,Sprts,209.0,114.84
+PROD-0064,Site Clothing Item 64,Clothing,737.12,516.91
+PROD-0065,Past Sports Item 65,Sports,11.22,6.49
+PROD-0066,Agreement Groceries Item 66,Groceries,378.58,180.86
+PROD-0067,Southern Clothing Item 67,Clothing,112.28,58.18
+PROD-0068,Vote Furniture Item 68,Furniture,848.9,435.59
+PROD-0069,Process Sprts Item 69,Sprts,469.32,303.21
+PROD-0070,Growth Electronics Item 70,electronics,330.45,244.57
+PROD-0071,Husband Furniture Item 71,Furniture,866.39,422.91
+PROD-0072,Bill Sprts Item 72,Sprts,450.04,227.41
+PROD-0073,Later Electronics Item 73,Electronics,259.93,107.33
+PROD-0074,Hair Clothing Item 74,Clothing,550.56,317.09
+PROD-0075,Heavy Furniture Item 75,Furniture ,51.07,25.41
+PROD-0076,Its Furniture Item 76,Furniture,817.9,395.74
+PROD-0077,Have Clothing Item 77,Clothing,134.68,76.94
+PROD-0078,Arrive Groceries Item 78,GROCERIES,887.16,430.02
+PROD-0079,Recently Clothing Item 79,Clothing,606.56,404.31
+PROD-0080,Election Furniture Item 80,Furniture ,217.69,142.56
+PROD-0081,End Groceries Item 81,GROCERIES,334.17,207.62
+PROD-0082,Easy Electronics Item 82,electronics,572.01,336.07
+PROD-0083,Raise Furniture Item 83,Furniture ,85.81,59.41
+PROD-0084,Forget Sprts Item 84,Sprts,292.1,135.91
+PROD-0085,Person Electronics Item 85,electronics,41.49,25.18
+PROD-0086,Become Clothing Item 86,Clothing,611.42,248.12
+PROD-0087,Whether Electronics Item 87,electronics,463.32,222.06
+PROD-0088,Rise Electronics Item 88,Electronics,582.43,268.52
+PROD-0089,Attorney Sports Item 89,Sports,-623.39,333.74
+PROD-0090,Trouble Clothing Item 90, Clothing,843.37,377.94
+PROD-0091,Focus Groceries Item 91,Groceries,310.25,136.42
+PROD-0092,Building Clothing Item 92, Clothing,832.6,588.71
+PROD-0093,Green Electronics Item 93,Electronics,235.86,148.83
+PROD-0094,Condition Sports Item 94,Sports,736.41,437.66
+PROD-0095,Again Sprts Item 95,Sprts,479.04,232.17
+PROD-0096,Nothing Furniture Item 96,Furniture,88.33,63.07
+PROD-0097,Gas Electronics Item 97,electronics,,504.03
+PROD-0098,Always Furniture Item 98,Furniture ,308.43,161.07
+PROD-0099,Magazine Furniture Item 99,Furniture,654.73,467.47
+PROD-0100,Really Furniture Item 100,Furniture,798.94,537.65
+PROD-0101,Treat Electronics Item 101,Electronics,-579.62,248.92
+PROD-0102,Knowledge Clothing Item 102, Clothing,149.66,106.93
+PROD-0103,Out Electronics Item 103,electronics,547.75,220.86
+PROD-0104,Myself Groceries Item 104,GROCERIES,95.82,60.58
+PROD-0105,Week Furniture Item 105   ,Furniture ,9.53,4.35
+PROD-0106,Know Groceries Item 106,GROCERIES,496.12,318.59
+PROD-0107,Example Furniture Item 107,Furniture ,588.51,281.6
+PROD-0108,Again Sprts Item 108,Sprts,642.4,310.3
+PROD-0109,Safe Sprts Item 109,Sprts,296.23,195.89
+PROD-0110,Manager Electronics Item 110,electronics,586.42,408.87
+PROD-0111,Per Sprts Item 111,Sprts,593.56,355.49
+PROD-0112,Age Sports Item 112,Sports,88.84,46.97
+PROD-0113,Free Furniture Item 113,Furniture ,242.36,117.64
+PROD-0114,Huge Sprts Item 114,Sprts,875.84,470.84
+PROD-0115,Own Furniture Item 115,Furniture,803.38,498.82
+PROD-0116,In Electronics Item 116,Electronics,716.36,412.57
+PROD-0117,Future Furniture Item 117,Furniture ,521.33,298.4
+PROD-0118,Page Sports Item 118,Sports,179.74,117.34
+PROD-0119,Billion Electronics Item 119,Electronics,256.29,104.7
+PROD-0120,System Sprts Item 120,Sprts,582.7,269.2
